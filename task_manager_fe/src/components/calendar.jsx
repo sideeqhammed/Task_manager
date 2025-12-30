@@ -3,8 +3,7 @@ import dayGridPlugin from '@fullcalendar/daygrid'
 
 function Calendar() {
   return(
-    <div className='flex justify-center  px-8'>
-      <div className='w-5xl max-w-5xl'>
+      <div className='w-8/10 h-full max-w-5xl border-2'>
         <FullCalendar
           plugins={[ dayGridPlugin ]}
           initialView="dayGridMonth"
@@ -14,8 +13,6 @@ function Calendar() {
           ]}
         />
       </div>
-      
-    </div>
   )
 }
 
